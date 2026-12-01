@@ -40,7 +40,7 @@ module PipelinedDatapath_tb;
         Reset = 0;
 
         // Run processor for 3000 ns
-        #3000;
+        #36000000;
 
         $display("Simulation completed.");
         $finish;
