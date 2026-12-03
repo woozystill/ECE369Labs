@@ -2,6 +2,11 @@
 # ECE369A - Lab 7
 # VBSME on Pipelined MIPS Datapath
 #
+# Team Member Contributions:
+# Zach Scheve  - 40%
+# Madi Mustafa - 20%
+# Trevor Fife  - 40%
+#
 # Based on the Lab 3 VBSME implementation.
 # Five test cases are executed sequentially.
 #
