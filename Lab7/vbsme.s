@@ -402,16 +402,7 @@ done:
 
 # Calculate the address for the current search position
 convert_position:
-    add $t0, $zero, $zero
-    add $t1, $zero, $zero
-
-sad_row_offset:
-    beq $t1, $t8, sad_row_offset_done
-    add $t0, $t0, $s1
-    addi $t1, $t1, 1
-    j sad_row_offset
-
-sad_row_offset_done:
+    mul $t0, $t8, $s1
     add $t0, $t0, $t9
     sll $t0, $t0, 2
     add $t0, $a1, $t0
