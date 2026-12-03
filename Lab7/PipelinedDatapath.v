@@ -1,10 +1,10 @@
-// ECE369A - Lab 6
+// ECE369A - Lab 7
 // Pipelined Datapath
 //
 // Team Member Contributions:
-// Zach Scheve  - 45%
-// Madi Mustafa - 10%
-// Trevor Fife  - 45%
+// Zach Scheve  - 40%
+// Madi Mustafa - 20%
+// Trevor Fife  - 40%
 
 `timescale 1ns / 1ps
 
